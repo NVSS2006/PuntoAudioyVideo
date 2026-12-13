@@ -37,27 +37,27 @@ public class MainController {
 
     @FXML
     private void onAgregarButtonClick(ActionEvent event) {
-        cambiarEscena(event, "org/project/proyectopundovideoaudio/view/agregar-view.fxml", "Registrar equipo");
+        cambiarEscena(event, "/org/project/proyectopundovideoaudio/view/agregar-view.fxml", "Registrar equipo");
     }
 
     @FXML
     private void onBuscarButtonClick(ActionEvent event) {
-        cambiarEscena(event, "org/project/proyectopundovideoaudio/view/buscar-view.fxml", "Buscar equipos");
+        cambiarEscena(event, "/org/project/proyectopundovideoaudio/view/buscar-view.fxml", "Buscar equipos");
     }
 
     @FXML
     private void onModificarButtonClick(ActionEvent event) {
-        cambiarEscena(event, "org/project/proyectopundovideoaudio/view/modificar-view.fxml", "modificar estado de equipo");
+        cambiarEscena(event, "/org/project/proyectopundovideoaudio/view/modificar-view.fxml", "modificar estado de equipo");
     }
 
     @FXML
     private void onCancelarButtonClick(ActionEvent event) {
-        cambiarEscena(event, "org/project/proyectopundovideoaudio/view/cancelar-view.fxml", "Cancelar equipo");
+        cambiarEscena(event, "/org/project/proyectopundovideoaudio/view/cancelar-view.fxml", "Cancelar equipo");
     }
 
     @FXML
     private void onListarButtonClick(ActionEvent event) {
-        cambiarEscena(event, "org/project/proyectopundovideoaudio/view/listar-view.fxml", "Listar equipos");
+        cambiarEscena(event, "/org/project/proyectopundovideoaudio/view/listar-view.fxml", "Listar equipos");
     }
 
     @FXML

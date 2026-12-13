@@ -151,7 +151,7 @@ public class BuscarController {
 
     @FXML
     private void onVolverButtonClick(ActionEvent event) {
-        String rutaMain = "/org/example/puntoaudiovideoproyecto/view/main-view.fxml";
+        String rutaMain = "/org/project/proyectopundovideoaudio/view/main-view.fxml";
         try {
             URL fxmlLocation = getClass().getResource(rutaMain);
             if (fxmlLocation == null) {
