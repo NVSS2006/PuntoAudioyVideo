@@ -110,7 +110,7 @@ public class MainController {
         }catch (SQLException e) {
             mostrarAlerta(Alert.AlertType.ERROR, "Error de conexion",
                     "No se pudo conectar a la base de datos Oracle:\n" + e.getMessage());
-            return null:
+            return null;
         }
     }
 
