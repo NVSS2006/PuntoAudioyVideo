@@ -37,7 +37,7 @@ public class ModificarController {
     @FXML private Label lblMensaje;
 
     private EquiposRepository equiposRepository;
-    private String rutaVistaVolver = "/org/project/proyectopundovideoaudio/video/main-view.fxml";
+    private String rutaVistaVolver = "/org/project/proyectopundovideoaudio/view/main-view.fxml";
     private Equipos equipoCargado;
 
     @FXML
