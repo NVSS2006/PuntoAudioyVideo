@@ -1,14 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="org.project.proyectopundovideoaudio.controller.MainController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.project.proyectopundovideoaudio.controller.MainController">
+   <children>
+      <Label layoutX="30.0" layoutY="30.0" text="Menú Principal - Punto Audio y Video" />
+      <Label layoutX="30.0" layoutY="54.0" text="Selecciona una opción para gestionar el inventario:" />
+      <VBox alignment="CENTER" layoutX="200.0" layoutY="99.0" prefWidth="200.0" spacing="12.0">
+         <children>
+            <Button fx:id="btnAgregar" mnemonicParsing="false" onAction="#onAgregarButtonClick" prefHeight="38.0" prefWidth="200.0" text="Agregar Equipo">
+               <padding>
+                  <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+               </padding>
+            </Button>
+            <Button fx:id="btnBuscar" mnemonicParsing="false" onAction="#onBuscarButtonClick" prefHeight="38.0" prefWidth="200.0" text="Buscar Equipo">
+               <padding>
+                  <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+               </padding>
+            </Button>
+            <Button fx:id="btnModificar" mnemonicParsing="false" onAction="#onModificarButtonClick" prefHeight="38.0" prefWidth="200.0" text="Modificar Estado">
+               <padding>
+                  <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+               </padding>
+            </Button>
+            <Button fx:id="btnCancelar" mnemonicParsing="false" onAction="#onCancelarButtonClick" prefHeight="38.0" prefWidth="200.0" text="Cancelar Equipo">
+               <padding>
+                  <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+               </padding>
+            </Button>
+            <Button fx:id="btnListar" mnemonicParsing="false" onAction="#onListarButtonClick" prefHeight="38.0" prefWidth="200.0" text="Listar Equipos">
+               <padding>
+                  <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+               </padding>
+            </Button>
+         </children>
+      </VBox>
+      <HBox alignment="CENTER_RIGHT" layoutX="10.0" layoutY="365.0" prefWidth="580.0" spacing="10.0">
+         <children>
+            <Button fx:id="btnSalir" mnemonicParsing="false" onAction="#onSalirButtonClick" prefWidth="95.0" text="Salir">
+               <padding>
+                  <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+               </padding>
+            </Button>
+         </children>
+      </HBox>
+   </children>
 </AnchorPane>
