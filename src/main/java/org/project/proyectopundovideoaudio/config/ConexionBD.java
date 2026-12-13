@@ -7,7 +7,7 @@ import java.util.Properties;
 
 public class ConexionBD {
 
-    private static final String WALLET_DIR = "C:/Users/PC/Desktop/PuntoAudioVideoProyecto/Wallet_FM2006";
+    private static final String WALLET_DIR = "C:/Users/PC/Desktop/ProyectoPuntoVideoAudio/Wallet_FM2006";
     private static final String SERVICIO = "fm2006_high";
     private static final String URL = "jdbc:oracle:thin:@" + SERVICIO + "?TNS_ADMIN=" + WALLET_DIR;
 
